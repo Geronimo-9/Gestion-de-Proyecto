@@ -1,12 +1,12 @@
 
-package main.java.org.example.Controller;
+package main.java.org.example.Controllers;
 
-import org.example.DataBase.DataBaseUsuario;
-import org.example.Dominio.FaseProyecto;
-import org.example.Dominio.TipoActividad;
-import org.example.Dominio.Usuario;
-import org.example.UX_GUI.Pantallas;
-import org.example.services.ServicioProyectos;
+import main.java.org.example.DataBase.DataBaseUsuario;
+import main.java.org.example.Dominio.FaseProyecto;
+import main.java.org.example.Dominio.TipoActividad;
+import main.java.org.example.Dominio.Usuario;
+import main.java.org.example.UX_GUI.Pantallas;
+import main.java.org.example.services.ServicioProyectos;
 
 import java.util.Scanner;
 
